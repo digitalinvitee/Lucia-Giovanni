@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Lucia & Giovanni — Wedding Invitation</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Marcellus&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <main class="app-shell">
+
+    <audio id="bgMusic" loop>
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" id="musicBtn">♫</button>
+
+    <section id="home" class="app-section hero-section" style="background-image: url('home.png');">
+      <div class="home-content">
+        <p class="overline reveal">The wedding celebration of</p>
+
+        <div class="couple-names">
+          <h1 class="name name-left">Lucia</h1>
+          <span class="and-text">and</span>
+          <h1 class="name name-right">Giovanni</h1>
+        </div>
+
+        <p class="date-line reveal-delay">22 November 2025</p>
+        <p class="place-line reveal-delay">Florence, Italy</p>
+
+        <a href="#invitation" class="open-letter">Open Invitation</a>
+      </div>
+    </section>
+
+    <section id="invitation" class="app-section" style="background-image: url('3.png');">
+      <div class="letter-content">
+        <h2 class="letter-title">Dear Family & Friends,</h2>
+
+        <p class="letter-text">
+          With full hearts and endless joy, we invite you to share in the beginning
+          of our forever.
+        </p>
+
+        <p class="letter-text">
+          Your love, laughter, and presence would mean the world to us as we gather
+          beneath the soft evening light of Florence to celebrate our wedding day.
+        </p>
+
+        <p class="letter-text">
+          We cannot wait to create beautiful memories with you.
+        </p>
+
+        <p class="signature">Lucia & Giovanni</p>
+
+        <a href="#details" class="next-link">Discover Our Day</a>
+      </div>
+    </section>
+
+    <section id="details" class="app-section compact-section" style="background-image: url('3.png');">
+      <div class="page-content">
+        <h2 class="page-title">Details</h2>
+
+        <div class="details-list">
+          <div class="detail">
+            <span>Ceremony</span>
+            <p>5:00 PM · Villa di Oliveto</p>
+          </div>
+
+          <div class="detail">
+            <span>Reception</span>
+            <p>7:30 PM · The Garden Hall</p>
+          </div>
+
+          <div class="detail">
+            <span>Dress Code</span>
+            <p>Formal attire · soft neutral tones</p>
+          </div>
+        </div>
+
+        <a href="https://www.google.com/maps" target="_blank" class="paper-btn">
+          View Location
+        </a>
+      </div>
+    </section>
+
+    <section id="story" class="app-section" style="background-image: url('3.png');">
+      <div class="page-content story-content">
+        <p class="overline">Our Story</p>
+        <h2 class="page-title">A little piece of us</h2>
+
+        <p class="soft-text">
+          Some stories are written quietly — in little walks, soft smiles,
+          warm hands, and the feeling of coming home.
+        </p>
+
+        <div class="gallery">
+          <img src="1.jpg" alt="Couple photo">
+          <img src="4.jpg" alt="Couple photo">
+          <img src="5.jpg" alt="Couple photo">
+        </div>
+      </div>
+    </section>
+
+    <section id="rsvp" class="app-section compact-section" style="background-image: url('3.png');">
+      <div class="form-content">
+        <p class="overline">Kindly reply</p>
+        <h2 class="page-title">RSVP</h2>
+
+        <form id="rsvpForm">
+          <input type="text" placeholder="Full name" required>
+
+          <select required>
+            <option value="">Will you attend?</option>
+            <option>Joyfully accepts</option>
+            <option>Regretfully declines</option>
+          </select>
+
+          <input type="number" placeholder="Number of guests">
+
+          <textarea placeholder="Dietary requirements"></textarea>
+
+          <button type="submit" class="paper-btn">Send RSVP</button>
+        </form>
+
+        <p id="rsvpMessage" class="success-message">
+          Thank you, your RSVP has been received.
+        </p>
+      </div>
+    </section>
+
+    <section id="guestbook" class="app-section compact-section" style="background-image: url('3.png');">
+      <div class="form-content">
+        <p class="overline">Leave a little love</p>
+        <h2 class="page-title">Guestbook</h2>
+
+        <form id="guestbookForm">
+          <input type="text" placeholder="Your name" required>
+          <textarea placeholder="Write your message" required></textarea>
+
+          <button type="submit" class="paper-btn">Write Message</button>
+        </form>
+
+        <div id="messagesList" class="messages-list"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Created by <a href="https://www.instagram.com/digitallinvite/" target="_blank">INVITÉ</a></p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
